@@ -151,6 +151,8 @@ def _run_bot() -> None:
     from interfaces.telegram_bot import EcoClawTelegramBot
     from orchestrator.scheduler import EcoClawScheduler
 
+import utils.transport
+import utils.session
     bot = EcoClawTelegramBot()
     app = bot.build()
 
